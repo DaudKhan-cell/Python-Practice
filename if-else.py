@@ -34,9 +34,9 @@
 #     print("You are not in Mardan")
 
 
-email = "john.doe@example.com"
-if "@" and "." in email:
-    print("Email is valid")
-else:
-    print("Email is invalid")
+# email = "john.doe@example.com"
+# if "@" and "." in email:
+#     print("Email is valid")
+# else:
+#     print("Email is invalid")
 
